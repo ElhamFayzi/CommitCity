@@ -1,0 +1,30 @@
+# Python environments, caches, and builds
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Credentials, machine-specific settings, and live data
+.env
+.env.*
+*.pem
+*.key
+credentials*.json
+secrets/
+config.local.json
+*.local.json
+cache/
+.cache/
+*.log
+output/
+
+# Editor and OS metadata
+.DS_Store
+.vscode/
+.idea/
