@@ -1,0 +1,25 @@
+{
+  "projection": {
+    "week_y": 4.6
+  },
+  "buildings": {
+    "tile_size": 0.74,
+    "max_height": 125,
+    "window_fraction": 0.48
+  },
+  "display": {
+    "title": "Glass District",
+    "grid_size": 48,
+    "show_command": false
+  },
+  "animation": {
+    "fade": true,
+    "duration": 1.2
+  },
+  "palettes": {
+    "light": {
+      "left": "#84AED2",
+      "roof": "#AFE6F0"
+    }
+  }
+}
